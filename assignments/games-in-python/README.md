@@ -1,19 +1,45 @@
 
-# 🎮 Hangman Game Challenge
+# 📘 Assignment: Hangman Game Challenge
 
-Build the classic word-guessing game using Python strings, loops, and user input.
+## 🎯 Objective
 
-## � What You'll Build
+Build a classic Hangman game in Python to practice working with strings, loops, conditionals, lists, and user input.
 
-Create a Hangman game where players guess letters to reveal a hidden word before running out of attempts.
+## 📝 Tasks
 
-**Skills practiced:** String manipulation, loops, conditionals, random selection
+### 🛠️ Word Selection and Setup
 
-## ✅ Must Have's
+#### Description
+Create a list of words and choose one randomly for the player to guess.
 
-Your game must:
-- Randomly select words from a predefined list
-- Accept letter guesses and show current progress (_ _ _ format)
-- Track incorrect guesses remaining
-- End when word is guessed or attempts exhausted
-- Display win/lose messages
+#### Requirements
+Completed program should:
+
+- Define a list of possible words inside the program.
+- Use the `random` module to select one word at random.
+- Store the selected word so it can be used by the game loop.
+
+### 🛠️ Game Loop and Progress Display
+
+#### Description
+Implement the main game loop to accept letter guesses and show the players progress.
+
+#### Requirements
+Completed program should:
+
+- Ask the player to guess one letter at a time.
+- Display the current word progress with correctly guessed letters shown and unknown letters as underscores (e.g. `h _ n g m a n`).
+- Track guessed letters and avoid counting the same wrong guess twice.
+
+### 🛠️ Win/Lose Conditions and Messages
+
+#### Description
+Add end-of-game logic to detect whether the player wins or loses and show an appropriate message.
+
+#### Requirements
+Completed program should:
+
+- Keep track of the number of incorrect guesses remaining.
+- End the game when the player guesses all letters or runs out of attempts.
+- Display a win message when the word is fully guessed.
+- Display a loss message and reveal the correct word when attempts are exhausted.
